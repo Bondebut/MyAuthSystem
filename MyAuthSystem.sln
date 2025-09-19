@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyAuthSystem", "MyAuthSystem.csproj", "{15E200BB-55AE-BAFE-E1AE-4F8A3500D83E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{15E200BB-55AE-BAFE-E1AE-4F8A3500D83E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15E200BB-55AE-BAFE-E1AE-4F8A3500D83E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15E200BB-55AE-BAFE-E1AE-4F8A3500D83E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15E200BB-55AE-BAFE-E1AE-4F8A3500D83E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A0AF34D2-A0E8-4B31-BA23-7B3811A0B9AE}
+	EndGlobalSection
+EndGlobal

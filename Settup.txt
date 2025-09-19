@@ -1,0 +1,22 @@
+dotnet new webapi -o MyAuthSystem
+cd MyAuthSystem
+mkdir Models
+mkdir Dtos
+mkdir Data
+mkdir Controllers
+
+# สำหรับจัดการ JWT
+dotnet add package Microsoft.AspNetCore.Authentication.JwtBearer --version 8.0.0
+
+# สำหรับ Entity Framework Core (เราจะใช้ In-Memory Database เพื่อความง่าย)
+dotnet add package Microsoft.EntityFrameworkCore.InMemory
+dotnet add package Microsoft.EntityFrameworkCore.SqlServer
+dotnet add package Microsoft.EntityFrameworkCore.Design
+
+-- migration command
+dotnet ef migrations add <MigrationName> --สร้างไฟล์ Migration ใหม่
+dotnet ef database update	อัปเดตฐานข้อมูลตาม Migration ล่าสุด
+dotnet ef migrations remove	ลบ Migration ล่าสุดที่ยังไม่ได้ใช้
+dotnet ef migrations script	สร้างสคริปต์ SQL จาก Migration
+dotnet ef database drop	ลบฐานข้อมูลทิ้ง
+dotnet ef dbcontext scaffold ...	สร้าง DbContext จากฐานข้อมูลที่มีอยู่
